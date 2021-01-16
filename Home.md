@@ -5,3 +5,4 @@ Welcome to the Download-game wiki!
 * Download Zombie Army 4: Dead War - https://xiagame.blogspot.com/2021/01/download-zombie-army-4-dead-war.html
 * Download Balrum Free V1.6 - https://xiagame.blogspot.com/2021/01/download-balrum-free-v16.html
 * Download Game WWE 2K15 Free - https://xiagame.blogspot.com/2021/01/download-game-wwe-2k15-free.html
+* Diner Bros Free Download + Incl. ALL DLC’s - https://xiagame.blogspot.com/2021/01/download-Diner-Bros-Free-dlc.html
